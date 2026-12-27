@@ -21,11 +21,11 @@
 ### Featured Project
 
 #### [Jarvis Voice Agent](https://github.com/akshatsinghbaghel11/jarvis-voice-agent)
-A voice-controlled Windows computer agent powered by the **Gemini API**, local **`faster-whisper`** wake-word detection, and **`edge-tts`**.
-- **Always-listening wake word** (`"Hey Jarvis"`) with typed terminal fallback
-- **24 Windows automation tools** — app/URL launching, media & volume control, file management, PowerShell, screenshots, and mouse/keyboard control
+A real-time, voice-controlled Windows computer agent powered by **Gemini Live 1** (`v1beta`), **RTX CUDA-accelerated `faster-whisper`**, and an instant local fast-path.
+- **Turbo Live voice-to-voice** — bidirectional 16 kHz / 24 kHz audio streaming with instant barge-in *(no separate STT/TTS delay)*
+- **GPU-accelerated fallback** — automatic switch to CUDA `faster-whisper` wake-word mode + `~3 ms` local fast-path commands
+- **24 Windows automation tools** — app/URL launching, media & volume control, file management, PowerShell, JPEG screenshots (`0–1000` normalized coords), and mouse/keyboard control
 - **Safety first** — voice/terminal confirmation before destructive actions, audit logging, and an emergency mouse kill-switch
-- **Resilient failover** — automatic Gemini model fallback on temporary API high-demand errors
 
 ---
 
